@@ -28,4 +28,4 @@ and
 
 <br />
 
-My email is: <a href="mailto:koeglike@proton.me">koeglike@proton.me</a>
+My email is: <a href="mailto:me@koeg.dev">me@koeg.dev</a>
