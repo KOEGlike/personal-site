@@ -12,7 +12,10 @@ Here are some of my projects:
 				<a href={project.repo} target="_blank" rel="noopener noreferrer">
 					{project.name}
 				</a>
-			</b>: {project.description}
+			</b>: {project.description}.
+			{#if project.demo}
+				Check out the <a href={project.demo} target="_blank" rel="noopener noreferrer"> demo </a>
+			{/if}
 		</li>
 	{/each}
 </ul>
