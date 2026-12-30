@@ -21,8 +21,8 @@ export const projects = [
 	},
 	{
 		name: 'Hetrosmos',
-		repo: 'https://github.com/koeglike/mito',
-		demo: 'https://github.com/KOEGlike/hetrosmos',
+		repo: 'https://github.com/KOEGlike/hetrosmos',
+		demo: 'https://hetrosmos.koeg.dev/',
 		description:
 			'A traveling electromagnetic wave sim with examples and accompanying articles that explain the concepts'
 	}
