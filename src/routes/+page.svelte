@@ -31,4 +31,8 @@ and
 
 <br />
 
+I also keep a [journal](https://journal.koeg.dev) which you should totally check out!
+
+<br />
+
 My email is: <a href="mailto:me@koeg.dev">me@koeg.dev</a>
